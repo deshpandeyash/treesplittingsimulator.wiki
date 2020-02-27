@@ -1,6 +1,7 @@
 ## Tree Algorithm Settings
 After running the script simstudy.py, a selection menu such as this will appear
 <br/>
+<br/>
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/settingsmenu.PNG" width="300" height="500">
 1. Here Q stands for the number of node child nodes a collision will have in the algorithm. It is also referred to as 'd' in certain literatures. If Q = 2, we call it a Binary Tree Algorithm. If Q = 4, Ternary Tree algorithm and so on.. 
 This simulator limits may Q to 10. 
