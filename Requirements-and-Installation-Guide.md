@@ -12,3 +12,7 @@ Graphviz 0.13.2 is a python wrapper. We need to install the graphviz executable 
 
 ## Installation Guide for Graphviz on Linux
 Just donwload the appropriate graphviz executable from https://graphviz.gitlab.io/_pages/Download/ 
+
+## Execution 
+The simulator incorporates different tests and parameters for different tree splitting collision resolution algorithms.
+The best procedure to run a test is to run the script simstudy.py and then follow the approriate path according to the wiki. 
