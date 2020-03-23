@@ -20,14 +20,14 @@ These are the Tests that can be directly run from the GUI. Note that they are de
 This test uses a Graphviz module to create a tree vizualisation. This is extrmemely useful to find bugs in the algorithm as well as demonstrate the effects of SIC, K-MPR, Q , MTA and Unfair Splitting.
 The vizualisation looks like - 
 <br/>
-<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/Result.png" width="300" height="500"> 
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/Result.png" width="500" height="500"> 
 <br/>
 The above example is of a Modified Binary Tree algorithm proposed by Capetanakis in 1978. A red circle indicated a skipped slot. The left most branch is names d-1 and then the naming is hierarchialy descending. The number inside the circle indicates the number of packets that transmitted in the slot. The number outside indicates the result of the slot - 0 is idle, 1 is success and 2 is collision. 
 
 ### Static Tree Mulitple Runs
 A static tree is the collision resoltion procedure for a single tree knowing that a given number of packets have collided. In gated access, all other incoming packets are blocked. In this test, we can perform a simulation of this test multiple times to get a stochastic result (histogram) of the throughput, slot distribution and retransmission distribution of the static tree. The GUI selection of this test needs 2 inputs - The number of users (packets collided in the first slot), and the number of times a tree must be simulated for the stochastic analysis. The result gives the three histograms. The most important one is the throughput which also tries to see if the theoretical throughtput lies within a given confidence interval of the mean of the data over the number of runs. 
 <br/>
-<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/ThroughputK1Q2histogram_static.png" width="300" height="500"> 
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/ThroughputK1Q2histogram_static.png" width="300" height="300"> 
 <br/>
 
 ### Sweep Through Users
@@ -36,4 +36,4 @@ The behaviour of the throughput is different when the number of users is small, 
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/K1Q2UserSweep.png" width="300" height="300"> 
 <br/>
 
-### Dynamic Arrivals Gated or Free Access
+### Sweep through Arrivals rates for Gated or Free Access
