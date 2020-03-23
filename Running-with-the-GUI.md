@@ -27,5 +27,5 @@ The above example is of a Modified Binary Tree algorithm proposed by Capetanakis
 ### Static Tree Mulitple Runs
 A static tree is the collision resoltion procedure for a single tree knowing that a given number of packets have collided. In gated access, all other incoming packets are blocked. In this test, we can perform a simulation of this test multiple times to get a stochastic result (histogram) of the throughput, slot distribution and retransmission distribution of the static tree. The GUI selection of this test needs 2 inputs - The number of users (packets collided in the first slot), and the number of times a tree must be simulated for the stochastic analysis. The result gives the three histograms. The most important one is the throughput which also tries to see if the theoretical throughtput lies within a given confidence interval of the mean of the data over the number of runs. 
 <br/>
-<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/throughput.png" width="300" height="500"> 
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/ThroughputK1Q2histogram_static.png" width="300" height="500"> 
 <br/>
