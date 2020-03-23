@@ -37,3 +37,9 @@ The behaviour of the throughput is different when the number of users is small, 
 <br/>
 
 ### Sweep through Arrivals rates for Gated or Free Access
+<br/>
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/ArrivalSettings.png" width="300" height="300"> 
+<br/>
+<br/>
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/K1Q2GatedArrivalSweep.png" width="300" height="300"> 
+<br/>
