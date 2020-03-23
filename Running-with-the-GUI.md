@@ -12,3 +12,9 @@ This simulator limits may Q to 10.
 5. Successive Interefernce Cancellation (SIC) is when the receiver saves collisions and then tries to resolve them iteratively when there is a success. 
 <br/>
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/selecttestmenu.PNG" width="300" height="500">
+These are the Tests that can be directly run from the GUI. Note that they are demonstrative in nature and the simulator includes many additional functions which can be used for deeper analysis. 
+<br/>
+### One Vizualisation of a Tree 
+This test uses a Graphviz module to create a tree vizualisation. This is extrmemely useful to find bugs in the algorithm as well as demonstrate the effects of SIC, K-MPR, Q , MTA and Unfair Splitting. 
+The vizualisation looks like - 
+ 
