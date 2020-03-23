@@ -37,9 +37,14 @@ The behaviour of the throughput is different when the number of users is small, 
 <br/>
 
 ### Sweep through Arrivals rates for Gated or Free Access
+The main idea of a tree splitting collision resolution algorithm is to be able to have a complete Medium Access Scheme at a packet level. In such case, there are going to be constant arrival of packets. The packets simply go through if a CRA is not on, otherwise they are buffered until the ongoing CRA is over. This is known as Gated access scheme. However, in a free access scheme, a new arrival simply joins the CRA. This test considers Poisson arrivals and sweeps through different values of mean arrival rate (packets/slot). The mean packet delay is then plotted. We expect the mean packet delay to rise exponentially from the 'breaking' point of the optimum throughput of the static tree test. For example, the throughput for a binary tree with SIC is 0.693 pckets/slot. THe mean packet delay for such a settings in a dynamic test with increase expnentially (become unstable) if the arrival rate becomes more than 0.693 packets per slot.  
+The GUI user input for the test looks like - 
 <br/>
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/ArrivalSettings.png" width="300" height="300"> 
 <br/>
+The stop condition for each simulation run is the number of slots. After these many slots, the arrivals are stopped and the last tree is resolved and the delay is plotted. For stochastic reasons we need to average over some number of runs, this is given from the second input in the GUI. The start, increment step size and the stop arrival rate of the sweep should also be then inputted int he last three windows. 
+
+The output looks like - 
 <br/>
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/K1Q2GatedArrivalSweep.png" width="300" height="300"> 
 <br/>
