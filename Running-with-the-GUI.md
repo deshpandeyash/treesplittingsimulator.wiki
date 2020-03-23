@@ -33,5 +33,7 @@ A static tree is the collision resoltion procedure for a single tree knowing tha
 ### Sweep Through Users
 The behaviour of the throughput is different when the number of users is small, hence this test can be used to see how the simulation behaves with respect to the change in the number of users. This test is also useful in demonstrating the 'Oscillations' observed in the K-MPR version of the tree splitting algorithms. The user input window in the GUI for this test requires 2 entries - Max number of users and number of runs for each user. The sweep range for the number of users is consdiered from K + 1 until Max number of users. For each number of users (N) the simulation takes the average throughput over the number of runs for each user. The result of the simulation gives a plot alongside the theoretical plot from the equations in Theoretical Plots for comparison. 
 <br/>
-<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/K1Q2UserSweep.png" width="300" height="500"> 
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/K1Q2UserSweep.png" width="300" height="300"> 
 <br/>
+
+### Dynamic Arrivals Gated or Free Access
