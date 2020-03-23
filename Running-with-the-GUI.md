@@ -17,8 +17,8 @@ These are the Tests that can be directly run from the GUI. Note that they are de
 <br/>
 ###One Vizualisation of a Tree 
 This test uses a Graphviz module to create a tree vizualisation. This is extrmemely useful to find bugs in the algorithm as well as demonstrate the effects of SIC, K-MPR, Q , MTA and Unfair Splitting.
-<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/OneViz.PNG" width="300" height="500"> 
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/OneViz.png" width="300" height="500"> 
 The vizualisation looks like - 
 <br/>
-<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/Result.PNG" width="300" height="500"> 
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/Result.png" width="300" height="500"> 
  
