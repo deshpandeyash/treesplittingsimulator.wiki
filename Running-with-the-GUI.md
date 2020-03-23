@@ -21,4 +21,6 @@ This test uses a Graphviz module to create a tree vizualisation. This is extrmem
 The vizualisation looks like - 
 <br/>
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/Result.png" width="300" height="500"> 
+<br/>
+The above example is of a Modified Binary Tree algorithm proposed by Capetanakis in 1978. A red circle indicated a skipped slot. The left most branch is names d-1 and then the naming is hierarchialy descending. The number inside the circle indicates the number of packets that transmitted in the slot. The number outside indicates the result of the slot - 0 is idle, 1 is success and 2 is collision. 
  
