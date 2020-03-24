@@ -49,6 +49,10 @@ The output looks like -
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/K1Q2GatedArrivalSweep.png" width="300" height="300"> 
 <br/>
 
+### Static Grid Sweep
+It is also useful to see the performance of the algorithms with respect to change in K for a given d and N. Static Grid sweep allows for defining a range of K and then plots the Slot Degree Distribution, Retransmission Distribution and Delay Distribution as a fucntion of K for a given N. This test also allows for us to see how this function scales according to N by giving 3 different values of N. 
+ 
+
 ### Sweep Through Users of Theoretical Results
 The development of an algorithm also invloves seeing the effects of a closed form or recursive equation of throughput. Most likely, the investigator will also require to compare it with the performance of other already established algorithms. Hence, all theoretical closed form equations are places in theoretical_plots.py and some or all of them can be called from the GUI through this test. The user inputs are simply, the different tests and the max number of users for the usersweep test. The different algorithms that can be currently tested are - 
 1. K-MPR based d-ary Tree with and without SIC. 
