@@ -48,3 +48,13 @@ The output looks like -
 <br/>
 <img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/K1Q2GatedArrivalSweep.png" width="300" height="300"> 
 <br/>
+
+### Sweep Through Users of Theoretical Results
+The development of an algorithm also invloves seeing the effects of a closed form or recursive equation of throughput. Most likely, the investigator will also require to compare it with the performance of other already established algorithms. Hence, all theoretical closed form equations are places in theoretical_plots.py and some or all of them can be called from the GUI through this test. The user inputs are simply, the different tests and the max number of users for the usersweep test. The different algorithms that can be currently tested are - 
+1. K-MPR based d-ary Tree with and without SIC. 
+2. d-ary SIC
+3. Simple Binary Tree
+
+The tests also currently support recursive equations, however for large N, this equations take a lot of time to produce and output. 
+
+
