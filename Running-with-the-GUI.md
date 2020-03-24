@@ -50,7 +50,11 @@ The output looks like -
 <br/>
 
 ### Static Grid Sweep
-It is also useful to see the performance of the algorithms with respect to change in K for a given d and N. Static Grid sweep allows for defining a range of K and then plots the Slot Degree Distribution, Retransmission Distribution and Delay Distribution as a fucntion of K for a given N. This test also allows for us to see how this function scales according to N by giving 3 different values of N. 
+It is also useful to see the performance of the algorithms with respect to change in K for a given d and N. Static Grid sweep allows for defining a range of K and then plots the Slot Degree Distribution, Retransmission Distribution and Delay Distribution as a fucntion of K for a given N. This test also allows for us to see how this function scales according to N by giving 3 different values of N. The results look like this - 
+<br/>
+<img src="https://github.com/deshpandeyash/treesplittingsimulator/blob/master/PagesImages/DelayDegreeDistribution.png" width="300" height="300"> 
+<br/>
+
  
 
 ### Sweep Through Users of Theoretical Results
